@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: "Roboto", sans-serif;
+}
+nav{
+    padding: 20px 0;
+    background-color: #ffffffe8;
+}
+nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title ul{
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+}
+.title ul a{
+    font-weight:400;
+    font-size: 16px;
+    color: #4F5665;
+    text-decoration: none;
+}
+.logobtn{
+    align-items: center;
+    gap:30px;
+    display: flex;
+}
+.logobtn h1{
+    font-weight:700;
+    font-size: 16px;
+    color: #4F5665;
+}
+.logobtn button{
+    border-radius:20px;
+    padding: 10px 30px;
+    background-color: #fff;
+    color: #F53855;
+    border: solid 2px #F53855;
+}
+.hero{
+    padding: 40px 0;
+}
+.access h1{
+    width: 500px;
+    font-weight: 500;
+    font-size: 50px;
+    margin-bottom:20px;
+}
+.access p{
+    width: 400px;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom:50px;
+}
+.access button{
+    color: #fff;
+    border: none;
+    box-shadow: 1px 10px 20px #f67474;
+    background-color: #F53838;
+    border-radius: 8px;
+    padding: 15px 50px;
+}
+.servisinfo .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 60px 60px;
+    background-color: #fff;
+}
+.servisinfo .container:hover{
+    box-shadow:0px 10px 10px #cdcdd0;
+}
+.servis{
+    justify-content:center;
+    width: 30%;
+    gap: 30px;
+    display: flex;
+}
+.servis h1{
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.servis p{
+    font-weight: 400;
+    font-size:20px;
+}
+.servis2{
+    justify-content:center;
+    width: 30%;
+    gap: 30px;
+    display: flex;
+}
+.servis3{
+    justify-content:center;
+    width: 30%;
+    gap: 30px;
+    display: flex;
+}
+.div{
+    height: 100px;
+    border: #cdcdd0 solid 2px;
+}
+.operatr .container{
+    padding:60px 0;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+.operatrinfo h1{
+    width: 350px;
+    font-weight: 500;
+    font-size:35px;
+    margin-bottom: 40px;
+}
+.operatrinfo p{
+    width:400px;
+    font-weight: 400;
+    font-size: 16px;
+}
+.operatrplan{
+    display: flex;
+    justify-content: space-between;
+}
+.operatrplan .box{
+    display: flex;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+.title{
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.plan{
+    padding: 50px 0;
+    background-color: #ededf051;
+}
+.plan .container h1{
+    text-align: center;
+    font-weight: 500;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.plan .container .p{
+    margin: 0 auto;
+    width: 550px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom:70px;
+}
+.infoplan h2{
+    text-align:center;
+    margin-bottom: 70px;
+}
+.infoplan{
+    padding: 40px 70px;
+    justify-content: center;
+    border-radius:10px;
+    background-color: #fff;
+    border:solid 2px #e2e2e2;
+    transition: all 0.3s ease-in-out;
+}
+.infoplan:hover{
+    border:solid 2px #F53838;
+}
+.titleplan, .titleplan1, .titleplan2{
+    gap: 20px;
+    display: flex;
+    margin-bottom: 20px;
+}
+.titleplan1{
+    display: flex;
+    margin-bottom:110px;
+}
+.titleplan2{
+    display: flex;
+    margin-bottom: 60px;
+}
+
+.infoplan button{
+    font-size:16px;
+    font-weight: 700;
+    color: #F53855;
+    border: #F53855 solid 2px;
+    border-radius: 20px;
+    margin: 0 auto;
+    display: flex;
+    background-color: #fff;
+    padding: 10px 50px;
+    transition: all 0,3s ease-in-out;
+}
+.infoplan:hover button{
+    background-color: #F53838;
+    color: #fff;
+    box-shadow: 2px 10px 10px #f758702a;
+}
+.mapinfo{
+    padding: 70px 0;
+    background-color: #ededf051;
+}
+.mapinfo .container h1{
+    font-weight: 500;
+    font-size: 35px;
+    margin:0 auto;
+    width:400px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.mapinfo .container p{
+    font-weight:400;
+    font-size: 16px;
+    width: 400px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 150px;
+}
+.mapinfo .container img{
+    margin: 0 auto;
+    width: 1060px;
+}
+.mappartner {
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nawkoment{
+    padding: 50px 0 200px 0;
+    background-color: #ededf051;
+}
+.nawkoment .container h1{
+    font-weight: 500;
+    font-size: 35px;
+    width: 400px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 70px;
+}
+.nawkoment .container .p_one{
+    font-weight: 400;
+    font-size:16px;
+    width: 550px;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+.komnetinfo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.komnet{
+    height: 200px;
+    border-radius: 7px;
+    background-color: #fff;
+    border: #4f566548 solid 2px;
+    padding: 30px;
+    width: 380px;
+    margin-bottom: 50px;
+    transition: all 0.3s ease-in-out;
+}
+.komnet:hover{
+    border: #F53838 solid 2px;
+}
+.komnet .customer{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.komnet .customer h5{
+    font-weight: 500;
+    font-size: 18px;
+}
+.komnet .customer p{
+    font-weight: 400;
+    font-size: 14px;
+    text-align: start;
+}
+.p4{
+    gap: 15px;
+    display: flex;
+    margin-left: 50px;
+}
+.p4 i{
+    width: 13px;
+    color: #FEA250;
+}
+.sprol{
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+button{
+    border: #F53838 solid 2px;
+    font-size: 30px;
+    padding: 5px 10px;
+    border-radius: 50%;
+    color: #F53838;
+    background-color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+button:hover{
+    color: #fff;
+    background-color: #F53838;
+}
+footer{
+    position: relative;
+    padding: 200px 0;
+    background-color:  #ededf0;
+}
+.get{
+    width: 1200px;
+    top: -130px;
+    position: absolute;
+    border-radius: 10px;
+    padding: 70px 50px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.getinfo h1{
+    width: 350px;
+    font-weight:500;
+    font-size:35px;
+    margin-bottom: 15px;
+}
+.getinfo p{
+    font-weight: 400;
+    font-size: 16px;
+}
+.get .btn{
+    box-shadow: 2px 10px  10px #f5899957;
+    border-radius: 7px;
+    padding: 15px 30px;
+}
+footer .container{
+    display: flex;
+    justify-content: space-between;
+}
+.mesnjr img{
+    margin-bottom: 20px;
+}
+.mesnjr p{
+    width: 320px;
+    font-weight:400;
+    font-size: 16px;
+    color: #4F5665;
+    margin-bottom: 30px;
+}
+.mesnjr button{
+    border: none;
+    padding: 5px;
+    font-size: 15px;
+    box-shadow: #4f566573 10px 10px 40px ;
+    margin-bottom: 20px;
+}
+.extra_child h4{
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.extra_child p{
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
